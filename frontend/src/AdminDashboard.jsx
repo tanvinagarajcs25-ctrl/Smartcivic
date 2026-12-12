@@ -1,8 +1,8 @@
 
 import { useEffect, useState } from 'react'
 
-const API_URL = 'http://localhost:3000/api/complaints'
-const BASE_URL = 'http://localhost:3000'
+const API_URL = 'https://smartcivic-backend-d2yh.onrender.com/api/complaints'
+const BASE_URL = 'https://smartcivic-backend-d2yh.onrender.com'
 
 function AdminDashboard({ onLogout }) {
   const [complaints, setComplaints] = useState([])

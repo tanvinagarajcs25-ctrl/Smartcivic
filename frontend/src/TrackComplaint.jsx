@@ -15,7 +15,7 @@ function TrackComplaint() {
 
     try {
       const response = await fetch(
-        `http://localhost:3000/api/complaints/${ticketId.trim()}`
+        `https://smartcivic-backend-d2yh.onrender.com/api/complaints/${ticketId.trim()}`
       )
 
       const result = await response.json()

@@ -52,7 +52,7 @@ function App() {
 
     try {
         const response = await fetch(
-            'http://localhost:3000/api/complaints/classify',
+            'https://smartcivic-backend-d2yh.onrender.com/api/complaints/classify',
             {
                 method: 'POST',
                 body: formData
@@ -166,7 +166,7 @@ function App() {
     }
 
     try {
-      const response = await fetch('http://localhost:3000/api/complaints', {
+      const response = await fetch('https://smartcivic-backend-d2yh.onrender.com/api/complaints', {
         method: 'POST',
         body: formData
       })
